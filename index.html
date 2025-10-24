@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VuelaMás - Ofertas de Vuelos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f6f9fc;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(135deg, #007bff, #00bcd4);
+      color: #fff;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      opacity: 0.9;
+    }
+
+    nav {
+      background-color: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #007bff;
+      margin: 10px 20px;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00bcd4;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1504198266285-165a4dddbabe?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-content h2 {
+      font-size: 2.5em;
+      margin-bottom: 15px;
+      animation: fadeInDown 1s ease;
+    }
+
+    .hero-content p {
+      font-size: 1.2em;
+      margin-bottom: 20px;
+    }
+
+    .hero-content a {
+      background: #00bcd4;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: background 0.3s;
+      font-weight: 600;
+    }
+
+    .hero-content a:hover {
+      background: #0097a7;
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .promos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .promo {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .promo:hover {
+      transform: translateY(-5px);
+    }
+
+    .promo img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .promo-info {
+      padding: 20px;
+    }
+
+    .promo-info h3 {
+      color: #007bff;
+      margin-bottom: 10px;
+    }
+
+    .promo-info p {
+      margin-bottom: 10px;
+      line-height: 1.4;
+    }
+
+    .precio {
+      font-weight: bold;
+      color: #00bcd4;
+      font-size: 1.2em;
+    }
+
+    footer {
+      background-color: #007bff;
+      color: white;
+      text-align: center;
+      padding: 30px 10px;
+      margin-top: 50px;
+    }
+
+    footer p {
+      font-size: 0.9em;
+      opacity: 0.8;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2em;
+      }
+      .hero-content h2 {
+        font-size: 1.8em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>✈️ VuelaMás</h1>
+    <p>Descubre los mejores precios para tus próximos vuelos</p>
+  </header>
+
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Promociones</a>
+    <a href="#">Destinos</a>
+    <a href="#">Contacto</a>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>¡Tu próxima aventura comienza aquí!</h2>
+      <p>Vuelos con descuentos de hasta el 50% a los destinos más populares del mundo</p>
+      <a href="#">Ver Ofertas</a>
+    </div>
+  </section>
+
+  <section class="promos">
+    <div class="promo">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=60" alt="Cancún">
+      <div class="promo-info">
+        <h3>Cancún, México</h3>
+        <p>Sol, playa y diversión en el Caribe. Vuela desde $250 USD ida y vuelta.</p>
+        <p class="precio">🔥 $250 USD</p>
+      </div>
+    </div>
+
+    <div class="promo">
+      <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=900&q=60" alt="París">
+      <div class="promo-info">
+        <h3>París, Francia</h3>
+        <p>Vive el romanticismo de la Ciudad de la Luz con un vuelo en oferta especial.</p>
+        <p class="precio">✨ $499 USD</p>
+      </div>
+    </div>
+
+    <div class="promo">
+      <img src="https://images.unsplash.com/photo-1493612276216-ee3925520721?auto=format&fit=crop&w=900&q=60" alt="Tokio">
+      <div class="promo-info">
+        <h3>Tokio, Japón</h3>
+        <p>Explora la cultura y tecnología de una de las ciudades más vibrantes del mundo.</p>
+        <p class="precio">🌸 $699 USD</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 VuelaMás | Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
